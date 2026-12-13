@@ -1,0 +1,1 @@
+{"bundle":"t001_premium_by_damage","source_file":"Insurance.sas","source_blob_sha":"7d4e8dd8eb6119257665687033b067a12253dbf6","source_commit":"3835c73a2bfd262eb55b301aeb1d3462b0c934ae","notes":"Insurance.sas (UNIVARIATE normality tests + TTEST of Annual_Premium by Vehicle_Damage) unchanged; a 40-row inline DATA step stands in for the imported WORK.IMPORT."}

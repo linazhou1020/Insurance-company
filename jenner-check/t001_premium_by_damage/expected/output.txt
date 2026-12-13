@@ -1,0 +1,58 @@
+                                                   The Jenner System               08:04 Sunday, December 13, 2026     1
+
+                        Vehicle_Damage=No
+
+                                               Variable:  Annual_Premium
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.987678    Pr < W       0.9935
+                              Kolmogorov-Smirnov    D     0.112861    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.023804    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.158798    Pr > A-Sq   >0.2500
+
+
+                        Vehicle_Damage=Yes
+
+                                               Variable:  Annual_Premium
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.951964    Pr < W       0.3979
+                              Kolmogorov-Smirnov    D     0.161747    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.055196    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.357592    Pr > A-Sq   >0.2500
+
+                                                   The Jenner System               08:04 Sunday, December 13, 2026     2
+
+                                               Variable:  Annual_Premium
+
+               Vehicle_Damage  Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+               --------------  -------------  --------  --------  --------  --------  --------  --------
+               No                                   20   29680.6    4894.7    1094.5   18536.0   39305.0
+               Yes                                  20   35135.9    4827.5    1079.5   25851.0   42671.0
+               Diff (1-2)      Pooled                    -5455.3    4861.2    1537.3                    
+               Diff (1-2)      Satterthwaite             -5455.3              1537.3                    
+
+               Vehicle_Damage  Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+               --------------  -------------  --------  --------  --------  --------  --------  --------
+               No                              29680.6   27389.7   31971.4    4894.7    3722.4    7149.1
+               Yes                             35135.9   32876.5   37395.2    4827.5    3671.3    7050.9
+               Diff (1-2)      Pooled          -5455.3   -8567.3   -2343.3    4861.2    3972.8    6265.1
+               Diff (1-2)      Satterthwaite   -5455.3   -8567.3   -2343.3                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            38     -3.55    0.0010
+                                 Satterthwaite  Unequal      37.993     -3.55    0.0010
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        19        19      1.03    0.9526
+
